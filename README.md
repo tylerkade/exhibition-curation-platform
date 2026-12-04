@@ -4,7 +4,7 @@
 
 ## 📄 Summary
 
-Easy Exhibitions is a full-stack web application that lets users explore artwork from public musuem collections.
+Easy Exhibitions is a full-stack web application that lets users explore artwork from public museum collections.
 
 Unregistered users can freely browse and filter through pieces from multiple museum collections. Registered
 users gain access to features like favouriting artworks and creating personalised exhibits.
@@ -84,7 +84,7 @@ This is a [Next.js](https://nextjs.org) project written in [Typescript](https://
 
 - Hosts the frontend, backend, and database under one roof for streamlined deployment.
 
-### **Other Notable Dependancies:**
+### **Other Notable Dependencies:**
 
 - [React](https://react.dev/)
 - [Postgres](https://www.postgresql.org/)
